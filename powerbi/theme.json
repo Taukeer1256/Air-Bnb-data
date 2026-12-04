@@ -1,0 +1,13 @@
+{
+  "name": "Airbnb Multi City",
+  "dataColors": [
+    "#FF385C",
+    "#007A87",
+    "#484848",
+    "#FFB400",
+    "#767676"
+  ],
+  "background": "#F7F7F7",
+  "foreground": "#222222",
+  "tableAccent": "#FF385C"
+}

@@ -1,0 +1,4 @@
+city,currency,listings,calendar,reviews
+New York,USD,data/raw/new_york/listings.csv.gz,data/raw/new_york/calendar.csv.gz,data/raw/new_york/reviews.csv.gz
+London,GBP,data/raw/london/listings.csv.gz,data/raw/london/calendar.csv.gz,data/raw/london/reviews.csv.gz
+Paris,EUR,data/raw/paris/listings.csv.gz,data/raw/paris/calendar.csv.gz,data/raw/paris/reviews.csv.gz

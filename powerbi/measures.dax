@@ -1,0 +1,69 @@
+Total Listings = COUNTROWS(Listings)
+
+Total Hosts = DISTINCTCOUNT(Listings[host_key])
+
+Average Nightly Price = IF(HASONEVALUE(Listings[currency]), AVERAGE(Listings[price]))
+
+Median Nightly Price = IF(HASONEVALUE(Listings[currency]), MEDIAN(Listings[price]))
+
+Min Price = IF(HASONEVALUE(Listings[currency]), MIN(Listings[price]))
+
+Max Price = IF(HASONEVALUE(Listings[currency]), MAX(Listings[price]))
+
+Total Reviews = COUNTROWS(Reviews)
+
+Snapshot Review Count = SUM(Listings[number_of_reviews])
+
+Average Rating = AVERAGE(Listings[rating])
+
+Rated Listings = COUNT(Listings[rating])
+
+Average Availability 365 = AVERAGE(Listings[availability_365])
+
+Calendar Nights = COUNT(Calendar[available_flag])
+
+Available Nights = CALCULATE(COUNTROWS(Calendar), Calendar[available_flag] = 1)
+
+Unavailable Nights = CALCULATE(COUNTROWS(Calendar), Calendar[available_flag] = 0)
+
+Availability Rate = DIVIDE([Available Nights], [Calendar Nights])
+
+Unavailable Rate = DIVIDE([Unavailable Nights], [Calendar Nights])
+
+Average Calendar Price = IF(HASONEVALUE(Listings[currency]), AVERAGE(Calendar[calendar_price]))
+
+Entire Homes = CALCULATE([Total Listings], Listings[room_type] = "Entire home/apt")
+
+Entire Home Share = DIVIDE([Entire Homes], [Total Listings])
+
+Private Rooms = CALCULATE([Total Listings], Listings[room_type] = "Private room")
+
+Average Capacity = AVERAGE(Listings[accommodates])
+
+Price per Guest = IF(HASONEVALUE(Listings[currency]), AVERAGEX(Listings, DIVIDE(Listings[price], Listings[accommodates])))
+
+Superhost Listings = CALCULATE([Total Listings], Hosts[superhost] = 1)
+
+Known Host Status Listings = CALCULATE([Total Listings], NOT ISBLANK(Hosts[superhost]))
+
+Superhost Listing Share = DIVIDE([Superhost Listings], [Known Host Status Listings])
+
+Listings per Host = DIVIDE([Total Listings], [Total Hosts])
+
+Neighborhood Share = DIVIDE([Total Listings], CALCULATE([Total Listings], REMOVEFILTERS(Locations[neighborhood]), REMOVEFILTERS(Listings[neighborhood])))
+
+Price Std Dev = IF(HASONEVALUE(Listings[currency]), STDEV.P(Listings[price]))
+
+Prior Month Reviews = CALCULATE([Total Reviews], DATEADD(Dates[date], -1, MONTH))
+
+Review MoM = DIVIDE([Total Reviews]-[Prior Month Reviews], [Prior Month Reviews])
+
+Weekend Price = CALCULATE([Average Calendar Price], Dates[weekend] = TRUE())
+
+Weekday Price = CALCULATE([Average Calendar Price], Dates[weekend] = FALSE())
+
+Weekend Premium = DIVIDE([Weekend Price]-[Weekday Price], [Weekday Price])
+
+Scenario Gross Potential = IF(HASONEVALUE(Listings[currency]), SUMX(Listings, Listings[price]*365*0.5))
+
+Missing Price Listings = [Total Listings]-COUNT(Listings[price])
