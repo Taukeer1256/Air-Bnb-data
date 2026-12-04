@@ -2,7 +2,6 @@
 Airbnb+Data/
 data/raw/
 data/processed/
-Screenshots/
 *.pbix
 __pycache__/
 *.py[cod]

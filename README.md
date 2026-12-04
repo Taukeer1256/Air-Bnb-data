@@ -2,7 +2,7 @@
 
 **Status:** supports the uploaded multi-city listings and reviews extracts in `Airbnb+Data/`, as well as the synthetic demo and separate Inside Airbnb snapshots. The uploaded files do not include source URLs or snapshot dates. No actual bookings, occupancy, revenue or market findings are claimed. Native PBIX is not included.
 
-The public repository intentionally excludes the uploaded source extracts and generated listing-, host-, and review-level tables. Place the files locally under `Airbnb+Data/` to run the uploaded-data workflow. Dashboard screenshots are also excluded because they are unverified mockups, not reports generated from these data.
+The public repository intentionally excludes the uploaded source extracts and generated listing-, host-, and review-level tables. Place the files locally under `Airbnb+Data/` to run the uploaded-data workflow. The `Screenshots/` folder contains illustrative dashboard mockups only; their example figures are not verified findings and were not generated from the uploaded data.
 
 ## Run on Windows
 1. Install Python and Power BI Desktop. Open a terminal in this folder.
