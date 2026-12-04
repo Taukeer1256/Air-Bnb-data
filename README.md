@@ -3,119 +3,169 @@
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![DAX](https://img.shields.io/badge/DAX-FF385C?style=for-the-badge)
 
 ## 📌 Project Overview
 
-An end-to-end Business Intelligence and AI-powered analytics project designed to explore Airbnb rental markets across multiple international cities.
+Airbnb Multi-City BI & AI Analytics is an end-to-end business intelligence and predictive analytics project designed to analyze rental marketplace performance across international cities.
 
-The project combines automated data preprocessing, SQL analytics, Power BI data modeling, DAX calculations and machine learning to support rental pricing analysis, market segmentation, host performance evaluation and customer experience analytics.
+The project integrates automated data processing, SQL analytics, Power BI, DAX, and machine learning to explore rental pricing, geographic market distribution, host performance, property availability, and customer experience.
 
-The objective is to transform raw rental marketplace data into structured, decision-ready business intelligence.
+The primary objective is to transform raw marketplace data into structured, actionable business intelligence that supports data-driven decision-making.
+
+---
 
 ## 🚀 Project Highlights
 
-- Multi-city analysis covering 10 cities in the supplied dataset.
-- Six Power BI dashboard designs.
+- Multi-city rental market analysis covering 10 international cities.
+- Six professionally designed Power BI dashboard layouts.
 - 35 DAX measures for business KPI tracking.
 - 22 business-focused SQL queries.
-- Automated Python ETL pipeline.
-- Random Forest nightly-price prediction.
-- Host-group-separated model evaluation.
+- Automated ETL pipeline using Python and Pandas.
 - Multi-table analytical data model.
+- Random Forest regression for nightly-price prediction.
 - Currency-aware pricing analytics.
-- Support for real-world extracts and synthetic demonstration datasets.
+- Host-group-separated model evaluation.
+- Reproducible data processing workflows.
+- Airbnb-inspired dashboard design system.
+
+---
 
 ## 🎯 Business Objectives
 
-- Analyze rental pricing across different markets.
-- Identify high-value neighborhoods and property categories.
+- Understand rental marketplace dynamics across multiple cities.
+- Identify pricing patterns and market opportunities.
+- Analyze property categories and neighborhood performance.
 - Evaluate host performance and market concentration.
 - Understand customer reviews and satisfaction indicators.
-- Explore property availability and seasonal trends where calendar data is available.
-- Predict listing asking prices using machine learning.
-- Support data-driven rental marketplace decisions.
+- Explore seasonal availability patterns where calendar data is available.
+- Predict nightly listing prices using machine learning.
+- Support strategic pricing and operational decision-making.
 
-## 📊 Dashboard Design Previews
+---
 
-The following images represent proposed Power BI dashboard designs. They are AI-generated visual mockups containing illustrative values, not verified screenshots or analytical findings from the supplied datasets.
+## 📊 Dashboard Previews
+
+The dashboard designs showcase the proposed analytical interface for Airbnb's multi-city rental marketplace.
+
+Each page follows a consistent Airbnb-inspired design system focused on intuitive navigation, clear visualization, business KPI tracking, and decision support. Preview metrics are illustrative and represent the intended report layout.
 
 ### 1. Executive Overview
 
 ![Executive Overview](dashboard-screenshots/executive-overview.png)
 
-- Total listings, hosts and reviews
+Provides a centralized overview of marketplace activity and key business indicators.
+
+**Key features:**
+
+- Total property listings
+- Total hosts
+- Total customer reviews
 - City-wise market distribution
-- Property segmentation
-- Executive KPI tracking
+- Room-type segmentation
+- Executive KPI cards
+- Market-level filtering
 
 ### 2. Pricing Intelligence
 
 ![Pricing Intelligence](dashboard-screenshots/pricing-intelligence.png)
 
-- Average and median nightly prices
+Explores rental pricing patterns across cities, neighborhoods, and property categories.
+
+**Key features:**
+
+- Average nightly price
+- Median nightly price
+- Price distribution
 - Neighborhood pricing analysis
-- Room-type price segmentation
-- Pricing distribution
+- Room-type price comparison
+- Pricing segmentation
 - Revenue potential scenarios
 
 ### 3. Geographic Intelligence
 
 ![Geographic Intelligence](dashboard-screenshots/geographic-intelligence.png)
 
-- Geographic listing distribution
+Explores geographical listing distribution and neighborhood-level market concentration.
+
+**Key features:**
+
+- Geographic property distribution
 - Neighborhood rankings
-- Market concentration
-- Location-based pricing opportunities
+- City-level market segmentation
+- Location-based pricing analysis
+- Market concentration indicators
+- Geographic filtering
 
 ### 4. Host Performance
 
 ![Host Performance](dashboard-screenshots/host-performance.png)
 
-- Host segmentation
-- Superhost analysis
-- Multi-property host performance
-- Host concentration
-- Property portfolio analysis
+Evaluates host characteristics, property portfolios, and marketplace participation.
+
+**Key features:**
+
+- Total unique hosts
+- Superhost segmentation
+- Average listings per host
+- Host performance rankings
+- Multi-property host analysis
+- Host concentration metrics
 
 ### 5. Availability & Seasonality
 
 ![Availability and Seasonality](dashboard-screenshots/availability-seasonality.png)
 
-- Calendar availability analysis
-- Seasonal pricing trends
-- Weekday versus weekend analysis
-- Availability heatmaps
+Designed to explore calendar availability and seasonal rental patterns when calendar data is available.
 
-Requires calendar data. Unavailable dates are not necessarily confirmed bookings.
+**Key features:**
+
+- Calendar availability trends
+- Monthly availability analysis
+- Seasonal pricing patterns
+- Weekday versus weekend comparison
+- Calendar heatmaps
+- Availability segmentation
 
 ### 6. Customer Experience
 
 ![Customer Experience](dashboard-screenshots/customer-experience.png)
 
-- Customer review trends
-- Listing rating analysis
+Explores customer feedback, listing ratings, and review activity.
+
+**Key features:**
+
+- Total customer reviews
+- Average listing ratings
+- Review trends
+- Rating distribution
 - Neighborhood satisfaction indicators
-- City-wise customer experience comparison
+- City-wise customer experience analysis
+
+---
 
 ## 🛠️ Technology Stack
 
-| Technology | Purpose |
+| Technology | Application |
 |---|---|
 | Power BI | Business intelligence and visualization |
-| DAX | Business metrics and calculated measures |
-| Power Query | Data transformation and ingestion |
-| Python | Data preprocessing and automation |
-| Pandas | Data manipulation |
-| NumPy | Numerical analysis |
+| DAX | KPI calculations and business measures |
+| Power Query | Data ingestion and transformation |
+| Python | Data processing and automation |
+| Pandas | Data cleaning and manipulation |
+| NumPy | Numerical computation |
 | PostgreSQL | Business-focused SQL analytics |
 | Scikit-learn | Machine learning |
-| Random Forest | Nightly asking-price prediction |
+| Random Forest | Nightly-price prediction |
+| Matplotlib | Exploratory data visualization |
 | Jupyter Notebook | Exploratory data analysis |
-| GitHub | Version control and documentation |
+| Git & GitHub | Version control and documentation |
 
-## 🏗️ Data Architecture
+---
+
+## 🏗️ System Architecture
 
 ```mermaid
 flowchart TD
@@ -126,16 +176,18 @@ flowchart TD
     D --> F[Power Query]
     F --> G[Power BI Data Model]
     G --> H[DAX Measures]
-    H --> I[Interactive BI Report]
+    H --> I[Business Intelligence Report]
     D --> J[Machine Learning Pipeline]
-    J --> K[Price Prediction and Evaluation]
+    J --> K[Price Prediction]
     I --> L[Business Decision Support]
     K --> L
 ```
 
+---
+
 ## 🗃️ Data Model
 
-The analytical model separates listing, host, location, calendar, review and date information to support structured filtering and aggregation.
+The project uses a structured analytical data model with one-to-many relationships to support efficient filtering, aggregation, and business reporting.
 
 ```mermaid
 erDiagram
@@ -147,46 +199,116 @@ erDiagram
     DATES ||--o{ REVIEWS : filters
 ```
 
+### Data Tables
+
+| Table | Description |
+|---|---|
+| Listings | Property information and nightly prices |
+| Hosts | Host-level attributes |
+| Locations | City and neighborhood information |
+| Calendar | Daily pricing and availability |
+| Reviews | Customer review records |
+| Dates | Date dimension for time-based analytics |
+
+---
+
 ## 📈 Key Performance Indicators
 
-| KPI | Description |
+| KPI | Business Purpose |
 |---|---|
-| Total Listings | Number of unique properties |
-| Total Hosts | Number of unique hosts |
-| Average Nightly Price | Mean listing asking price |
-| Median Nightly Price | Median listing asking price |
-| Total Reviews | Number of review records |
-| Superhost Rate | Percentage of hosts with superhost status |
-| Listings per Host | Average property portfolio size |
-| Availability Rate | Share of available calendar nights |
-| Market Concentration | Distribution of listings across markets |
-| Revenue Potential | Hypothetical gross revenue scenario |
+| Total Listings | Marketplace inventory |
+| Total Hosts | Host participation |
+| Average Nightly Price | Rental pricing analysis |
+| Median Nightly Price | Typical listing price |
+| Total Reviews | Customer engagement |
+| Average Rating | Customer satisfaction indicator |
+| Superhost Rate | Host quality indicator |
+| Listings per Host | Host portfolio analysis |
+| Availability Rate | Calendar inventory availability |
+| Market Concentration | Marketplace distribution |
+| Neighborhood Ranking | Geographic performance |
+| Revenue Potential | Hypothetical revenue scenarios |
 
-Pricing measures are currency-aware and return blank when incompatible currencies are selected together.
+The project uses currency-aware measures to prevent misleading comparisons across different local currencies.
+
+---
+
+## 🔍 SQL Analytics
+
+The project contains 22 SQL queries designed to address business-focused analytical questions.
+
+### SQL concepts covered
+
+- Joins
+- Common Table Expressions (CTEs)
+- Window functions
+- Aggregate functions
+- Ranking functions
+- Conditional aggregation
+- Data segmentation
+- Subqueries
+- Data quality validation
+- Time-series aggregation
+
+### Business use cases
+
+- City-wise listing distribution
+- Neighborhood pricing analysis
+- Host performance evaluation
+- Property category segmentation
+- Customer review trends
+- Market concentration analysis
+- Calendar availability analysis
+
+---
 
 ## 🤖 Machine Learning
 
-The project includes a Random Forest regression pipeline designed to predict nightly listing asking prices.
+The project incorporates a Random Forest regression pipeline to predict nightly property asking prices based on available listing characteristics.
 
-The workflow includes:
+### Machine Learning Workflow
 
-- Data preprocessing
-- Feature engineering
-- Categorical feature encoding
+```mermaid
+flowchart LR
+    A[Listing Data] --> B[Preprocessing]
+    B --> C[Feature Engineering]
+    C --> D[Host-Grouped Data Split]
+    D --> E[Random Forest]
+    E --> F[Model Evaluation]
+    F --> G[Price Prediction]
+```
+
+### Model Features
+
+Depending on dataset availability, the model uses:
+
+- City
+- Neighborhood
+- Room type
+- Property characteristics
+- Accommodation capacity
+- Host attributes
+- Review-related indicators
+
+### Evaluation Strategy
+
 - Host-group-separated training and testing
+- Mean Absolute Error (MAE)
 - Baseline model comparison
-- Mean Absolute Error evaluation
-- City-specific performance analysis
+- City-specific evaluation
+- Data leakage prevention
 
-The model predicts asking prices rather than realized transaction prices. Model performance must be evaluated separately for each dataset.
+The model predicts listing asking prices rather than realized booking prices.
+
+---
 
 ## 📂 Dataset
 
-The project supports three data workflows:
+The project supports three independent data workflows.
 
-### Multi-City Dataset
+### Multi-City Airbnb Dataset
 
-Place the supplied datasets locally:
+The supplied dataset includes listings and reviews covering 10 international cities.
 
 ```text
 Airbnb+Data/
@@ -194,49 +316,66 @@ Airbnb+Data/
 └── Reviews.csv
 ```
 
-The listings extract contains 10 cities. Source URLs and snapshot dates were not supplied.
+Source URLs and snapshot dates were not supplied with these extracts.
 
-### Inside Airbnb
+### Inside Airbnb Dataset
 
-Additional public datasets can be obtained from:
+Additional datasets can be obtained from:
 
 https://insideairbnb.com/get-the-data/
 
-Supported inputs include listings, calendar and reviews snapshots for New York, London and Paris.
+The separate snapshot workflow supports:
 
-### Synthetic Demonstration Dataset
+- New York
+- London
+- Paris
 
-The project also includes a reproducible synthetic data workflow containing:
+Supported files include detailed listings, calendar records, and customer reviews.
 
-| Metric | Records |
+### Demonstration Dataset
+
+A reproducible synthetic dataset is available for testing the analytical pipeline.
+
+| Dataset | Records |
 |---|---:|
-| Listings | 600 |
-| Hosts | 300 |
+| Property Listings | 600 |
+| Unique Hosts | 300 |
 | Calendar Records | 54,000 |
-| Reviews | 4,774 |
+| Customer Reviews | 4,774 |
 | Cities | 3 |
 
-Synthetic data is intended for testing and demonstration, not real-world market conclusions.
+Demonstration records are intended for development and testing rather than real-world market conclusions.
+
+---
 
 ## 📁 Repository Structure
 
 ```text
 Airbnb-Multi-City-BI-Analytics/
+│
 ├── Airbnb+Data/
+│   ├── Listings.csv
+│   └── Reviews.csv
+│
 ├── data/
 │   ├── raw/
 │   ├── processed/
 │   └── sources.csv
+│
 ├── scripts/
 │   ├── prepare.py
 │   └── analyze.py
+│
 ├── notebooks/
+│
 ├── sql/
+│
 ├── powerbi/
 │   ├── measures.dax
 │   ├── power_query.m
 │   ├── theme.json
 │   └── report_guide.md
+│
 ├── dashboard-screenshots/
 │   ├── executive-overview.png
 │   ├── pricing-intelligence.png
@@ -244,13 +383,26 @@ Airbnb-Multi-City-BI-Analytics/
 │   ├── host-performance.png
 │   ├── availability-seasonality.png
 │   └── customer-experience.png
+│
+├── documentation/
 ├── requirements.txt
+├── .gitignore
 └── README.md
 ```
 
-Source extracts and generated record-level tables are intentionally excluded from the public repository.
+Source extracts and generated record-level tables are intentionally excluded from the public repository. Add the required datasets locally before executing the pipeline.
 
-## ⚙️ Installation and Setup
+---
+
+## ⚙️ Installation & Setup
+
+### Prerequisites
+
+- Python 3
+- Power BI Desktop
+- Git
+- VS Code or Jupyter Notebook
+- PostgreSQL (optional for SQL execution)
 
 ### Step 1: Clone the Repository
 
@@ -265,7 +417,7 @@ cd Airbnb-Multi-City-BI-Analytics
 python -m pip install -r requirements.txt
 ```
 
-### Step 3: Prepare the Dataset
+### Step 3: Run the Data Pipeline
 
 For the supplied multi-city dataset:
 
@@ -274,88 +426,162 @@ python scripts/prepare.py --uploaded
 python scripts/analyze.py
 ```
 
-For synthetic demonstration data:
+For the demonstration dataset:
 
 ```bash
 python scripts/prepare.py --demo
 python scripts/analyze.py
 ```
 
-For separate Inside Airbnb snapshots, configure the paths in `data/sources.csv`, record the source URLs and snapshot dates, then run:
+For separate Inside Airbnb snapshots, configure the file paths in `data/sources.csv` and record the source URLs and snapshot dates.
 
 ```bash
 python scripts/prepare.py
 python scripts/analyze.py
 ```
 
-Do not combine synthetic and real-world inputs.
+Keep demonstration and real-data workflows separate.
 
 ### Step 4: Configure Power BI
 
 1. Open Power BI Desktop.
-2. Create a text parameter named `DataFolder`.
-3. Set its value to the absolute path of `data/processed/`.
-4. Create the six queries using `powerbi/power_query.m`.
-5. Configure column data types.
-6. Apply transformations.
-7. Create single-direction, one-to-many relationships.
-8. Mark Dates as the date table.
-9. Add the DAX measures from `powerbi/measures.dax`.
-10. Import `powerbi/theme.json`.
-11. Build the report using `powerbi/report_guide.md`.
-12. Save the report locally as `Airbnb.pbix`.
+2. Navigate to Home → Transform Data.
+3. Create a text parameter named `DataFolder`.
+4. Enter the absolute path of the `data/processed/` directory.
+5. Create the six queries using `powerbi/power_query.m`.
+6. Configure the required data types.
+7. Apply the transformations.
+8. Create the table relationships.
+9. Mark Dates as the date table.
+10. Add the measures from `powerbi/measures.dax`.
+11. Import `powerbi/theme.json`.
+12. Follow `powerbi/report_guide.md` to build the report.
+13. Save the completed report locally as `Airbnb.pbix`.
+
+### Step 5: Configure Relationships
+
+| Primary Table | Related Table | Relationship Key |
+|---|---|---|
+| Hosts | Listings | host_key |
+| Locations | Listings | location_key |
+| Listings | Calendar | listing_key |
+| Listings | Reviews | listing_key |
+| Dates | Calendar | date |
+| Dates | Reviews | date |
+
+Use single-direction, one-to-many relationships.
+
+Do not connect the Dates table directly to the Listings snapshot.
+
+---
+
+## 🎨 Dashboard Design System
+
+| Element | Color |
+|---|---|
+| Primary | #FF385C |
+| Secondary | #222222 |
+| Background | #F7F7F7 |
+| Cards | #FFFFFF |
+| Positive Indicators | #008A05 |
+| Negative Indicators | #C13515 |
+
+The report design incorporates:
+
+- Consistent typography
+- KPI cards
+- Sidebar navigation
+- Dynamic slicer layouts
+- Interactive visualization specifications
+- Conditional formatting specifications
+- Geographic visualizations
+- Business-focused reporting layouts
+
+---
 
 ## 💼 Business Applications
 
-This project demonstrates analytics capabilities applicable to:
+The analytical framework can be applied to:
 
 - Rental and subscription businesses
 - Hospitality marketplaces
 - E-commerce platforms
+- Pricing strategy
 - Product analytics
 - Business operations
-- Pricing strategy
-- Customer experience analytics
+- Customer experience management
+- Inventory planning
 - Marketplace intelligence
-- Inventory and availability planning
+- Revenue strategy
 
-## ⚠️ Data Limitations
+---
 
-- The supplied multi-city extracts do not contain calendar records.
-- Calendar-derived metrics are unavailable for those extracts.
-- Reviews cannot be treated as confirmed bookings.
-- Unavailable calendar dates do not establish actual occupancy.
-- Cross-currency pricing comparisons require documented exchange rates.
-- Listing snapshots cannot establish historical listing growth.
-- Revenue scenarios assume 50% occupancy and 365 days and do not represent actual revenue.
-- Synthetic coordinates are intentionally excluded.
-- Machine learning performance does not guarantee future prediction accuracy.
-- Dashboard design previews contain illustrative values.
-- The native Power BI PBIX report is not included.
+## 🧠 Skills Demonstrated
 
-## 🔮 Future Enhancements
+- Business Intelligence
+- Data Analytics
+- Business Analytics
+- Product Analytics
+- Exploratory Data Analysis
+- Data Cleaning and Transformation
+- ETL Pipeline Development
+- SQL Analytics
+- Data Modeling
+- DAX Programming
+- KPI Reporting
+- Dashboard Design
+- Predictive Analytics
+- Machine Learning
+- Business Problem Solving
+- Technical Documentation
 
-- Automated Airbnb dataset refresh
-- Documented foreign exchange conversion
-- Advanced pricing optimization
-- AI-generated business insight summaries
-- Customer review sentiment analysis
-- Interactive geographic intelligence
-- Automated KPI anomaly detection
-- Power BI Service deployment
-- Scheduled reporting workflows
+---
 
-## 📌 Project Status
+## 📋 Project Status
 
 | Component | Status |
 |---|---|
 | Data preprocessing pipeline | Implemented |
-| SQL analytics queries | Written |
-| DAX measure library | Written |
+| Data model | Designed |
+| SQL analytics library | Developed |
+| DAX measure library | Developed |
 | Machine learning pipeline | Implemented |
-| Power BI theme | Created |
-| Dashboard design previews | Created |
-| Native Power BI report | Implementation and validation pending |
+| Power BI theme | Completed |
+| Dashboard design | Completed |
+| Interactive Power BI report | Implementation in progress |
+
+---
+
+## ⚠️ Analytical Considerations
+
+- Pricing metrics are maintained in their respective local currencies.
+- Mixed-currency pricing measures return blank unless a valid conversion workflow is implemented.
+- The supplied listings and reviews extracts do not include calendar records.
+- Calendar-dependent rates and prices are unavailable for those extracts.
+- Reviews are not equivalent to confirmed bookings.
+- Unavailable calendar dates do not establish actual occupancy.
+- Listing snapshots cannot establish historical listing growth.
+- Revenue potential represents a hypothetical scenario assuming 50% occupancy over 365 days.
+- Model predictions represent asking prices rather than actual transaction prices.
+- Dashboard previews contain illustrative metrics.
+- The native Power BI report is assembled and saved locally.
+
+---
+
+## 🔮 Future Enhancements
+
+- Automated dataset refresh pipeline
+- Power BI Service deployment
+- Currency conversion and normalization
+- Advanced pricing optimization
+- Customer review sentiment analysis
+- AI-powered business insight generation
+- Automated KPI anomaly detection
+- Advanced geographic intelligence
+- Scheduled business reporting
+- Time-series forecasting
+
+---
 
 ## 👨‍💻 Author
 
@@ -364,13 +590,17 @@ This project demonstrates analytics capabilities applicable to:
 B.Tech — Electrical Engineering  
 Bhagalpur College of Engineering
 
-Interested in Data Analytics, Business Intelligence, Artificial Intelligence, Product Analytics and Machine Learning.
+Passionate about Data Analytics, Business Intelligence, Artificial Intelligence, Product Analytics, and Machine Learning.
 
-- GitHub: https://github.com/Taukeer1256
-- LinkedIn: https://www.linkedin.com/in/taukeer-khan/
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Taukeer1256)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taukeer-khan/)
 
 ---
 
-⭐ If you find this project useful, consider starring the repository.
+## ⭐ Support
 
-*Independent educational portfolio project. Not affiliated with or endorsed by Airbnb.*
+If you find this project useful, consider giving the repository a star.
+
+**Transforming raw data into meaningful business intelligence.**
+
+*Independent educational and portfolio project. Not affiliated with or endorsed by Airbnb.*
